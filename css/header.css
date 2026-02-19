@@ -1,0 +1,62 @@
+header {
+    background-color: rgb(17, 15, 15);
+    padding: 30px 30px;
+    color: white;
+    display: flex;
+    align-items: center; 
+    gap: 30px; 
+}
+
+.logo_container {
+    display: flex;
+    align-items: center; 
+    gap: 15px; 
+}
+
+.logo_site {
+    height: 50px; 
+    width: auto;
+}
+
+.nom_site {
+    font-size: 24px; 
+    font-weight: bold; 
+    color: white;
+}
+
+.lien_navigation {
+    flex: 1; 
+    display: flex;
+    align-items: center;
+    justify-content: center; 
+    gap: 25px; 
+}
+
+.lien_navigation a {
+    color: white;
+    text-decoration: none; 
+    font-size: 16px;
+    transition: color 0.3s; /* une petite animation au survol */
+}
+
+.lien_navigation a:hover {
+    color: #9b59b6; 
+}
+
+.button_inscription {
+    background-color: transparent; 
+    color: white;
+    border: 2px solid white; 
+    padding: 12px 24px; 
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px; 
+    cursor: pointer; 
+    transition: all 0.3s; 
+    text-decoration: none;
+}
+
+.button_inscription:hover {
+    background-color: white; 
+    color: rgb(17, 15, 15); 
+}

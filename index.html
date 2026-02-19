@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+        <title>Site d'adoption pour les animaux - ABDOULAYE SANGARE</title>
+        <!--Auteur : ABDOULAYE SANGARE SANA72340405-->
+        <link rel="stylesheet" href="css/header.css">
+        <link rel="stylesheet" href="css/general.css">
+        <link rel="stylesheet" href="css/main.css">
+    </head>
+    <body>
+        <!--L'entête de ma plateforme-->
+        <header id="top">
+            <div class="logo_container">
+                <img class="logo_site" src="images/Logo_plateforme.PNG" alt="Logo">
+                <span class="nom_site">Abdoulaye Adoptions</span>
+            </div>
+            
+            <nav class="lien_navigation">
+                <a href="html/chien.html">Adopter un chien</a>
+                <a href="html/chat.html">Adopter un chat</a>
+                <a href="html/lapin.html">Adopter un lapin</a>
+                <a href="html/refuges.html">Refuges</a>
+                <a href="html/familleAccueil.html">Famille d’accueil</a>
+                <a href="html/apropos.html">À propos</a>
+                <a href="html/contact.html">Contact</a>
+            </nav>
+            
+            <a class="button_inscription" href="html/familleAccueil.html">DEVENIR BÉNÉVOLE</a>
+        </header>
+
+        <!--Section principale de la plateforme-->
+        <main>
+            <!--La section hero-->
+            <section class="hero" aria-label="Présentation">
+                <div class="hero_text">
+                    <h1>Adoptez, sauvez une vie.</h1>
+                    <p>
+                    Des chiens, des chats et des lapins attendent une famille. Notre mission : vous aider à
+                    trouver un compagnon adapté à votre mode de vie, tout en soutenant les refuges.
+                    </p>
+
+                    <div class="hero_actions">
+                        <a class="btn_primary" href="#animaux">Voir les animaux</a>
+                        <a class="btn_secondary" href="html/familleAccueil.html">Devenir famille d’accueil</a>
+                    </div>
+                </div>
+
+                <figure class="hero_media">
+                    <img class="image-animal" src="images/chien-chat.jpg" alt="Chien et chat dans un refuge" />
+                    <figcaption>Chaque adoption compte : merci de soutenir les refuges.</figcaption>
+                </figure>
+            </section>
+
+            <!--Nos animaux-->
+            <section id="animaux" class="section_animaux" aria-label="Nos animaux">
+                <h2>Nos animaux à adopter</h2>
+                <p>
+                    Découvrez quelques profils et exigences de base. Pour chaque animal, vous trouverez des
+                    conseils simples (espace, temps, budget et besoins).
+                </p>
+
+                <div class="cards_animaux">
+                    <article class="carte_animal">
+                        <img class="image-animal" src="images/chien.WEBP" alt="Photo d’un chien" />
+                        <h3>Chien</h3>
+                        <p>
+                            Idéal si vous aimez bouger. Le chien a besoin de sorties régulières, d’éducation et
+                            d’attention quotidienne.
+                        </p>
+                        <a class="lien_carte" href="html/chien.html">Découvrir </a>
+                    </article>
+
+                    <article class="carte_animal">
+                        <img class="image-animal" src="images/chat.JPG" alt="Photo d’un chat" />
+                        <h3>Chat</h3>
+                        <p>
+                            Plus autonome, mais demande tout de même des soins, de la stimulation et un
+                            environnement sécurisé.
+                        </p>
+                        <a class="lien_carte" href="html/chat.html">Découvrir </a>
+                    </article>
+
+                    <article class="carte_animal">
+                        <img class="image-animal" src="images/lapin.jpeg" alt="Photo d’un lapin" />
+                        <h3>Lapin</h3>
+                        <p>
+                            Calme et sensible. Il a besoin d’un espace adapté, d’une bonne alimentation et de
+                            manipulations douces.
+                        </p>
+                        <a class="lien_carte" href="html/lapin.html">Découvrir </a>
+                    </article>
+                </div>
+            </section>
+
+            <!-- LISTE NON ORDONNÉE -->
+            <section class="section_listes" aria-label="Pourquoi adopter">
+            <h2>Pourquoi adopter ?</h2>
+            <ul>
+                <li>Vous offrez une seconde chance à un animal dans le besoin.</li>
+                <li>Vous réduisez l’abandon en soutenant les refuges.</li>
+                <li>Vous gagnez un compagnon loyal et affectueux.</li>
+                <li>Vous encouragez une adoption responsable plutôt que l’achat impulsif.</li>
+                <li>Vous participez à une démarche humaine et solidaire.</li>
+            </ul>
+            </section>
+
+            <!-- LISTE ORDONNÉE -->
+            <section class="section_listes" aria-label="Étapes de l'adoption">
+            <h2>Les étapes de l’adoption</h2>
+            <ol>
+                <li>Choisir un animal compatible avec votre rythme de vie.</li>
+                <li>Contacter un refuge ou consulter les profils disponibles.</li>
+                <li>Faire une rencontre et répondre aux questions d’adoption.</li>
+                <li>Préparer votre logement (sécurité, nourriture, accessoires).</li>
+                <li>Finaliser l’adoption et assurer le suivi vétérinaire.</li>
+            </ol>
+            </section>
+
+            <section class="section_tableau" aria-label="Comparatif">
+                <h2>Quel animal pour quel rythme de vie ?</h2>
+                <p>
+                    Ce tableau donne une idée générale. Chaque animal est différent : informez-vous bien avant
+                    de prendre une décision.
+                </p>
+
+                <table>
+                    <caption>Comparatif rapide des besoins </caption>
+                    <thead>
+                    <tr>
+                        <th scope="col">Animal</th>
+                        <th scope="col">Espace recommandé</th>
+                        <th scope="col">Temps quotidien</th>
+                        <th scope="col">Budget mensuel (estimé)</th>
+                        <th scope="col">Niveau d’activité</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <tr>
+                        <th scope="row">Chien</th>
+                        <td>Appartement possible + sorties</td>
+                        <td>Élevé (promenades + éducation)</td>
+                        <td>Moyen à élevé</td>
+                        <td>Élevé</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Chat</th>
+                        <td>Appartement/maison</td>
+                        <td>Moyen (jeux + entretien)</td>
+                        <td>Moyen</td>
+                        <td>Moyen</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Lapin</th>
+                        <td>Espace sécurisé + enclos</td>
+                        <td>Moyen (nettoyage + sorties)</td>
+                        <td>Faible à moyen</td>
+                        <td>Faible à moyen</td>
+                    </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <!-- LIENS UTILES -->
+            <section class="section_liens" aria-label="Liens utiles">
+                <h2>Liens utiles</h2>
+                <p>
+                    Pour trouver un refuge près de chez vous et mieux comprendre le processus, consultez notre page dédiée :
+                </p>
+                <p>
+                    <a href="html/refuges.html">Voir la page “Refuges”</a>
+                </p>
+            </section>
+        </main>
+
+        <footer>
+            <p>© 2026 — Abdoulaye Adoptions</p>
+            <p><a href="#top">Retour en haut</a></p>
+        </footer>
+
+    </body>
+</html>

@@ -1,0 +1,301 @@
+main{
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+main > h1 {
+  font-size : 42px;
+  margin-bottom: 12px;
+}
+
+main > p {
+  max-width: 900px;
+  line-height: 1.7;
+  margin-bottom: 28px;
+  color: #333;
+}
+
+.hero-animal{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  margin: 45px 0 70px;
+}
+
+.hero-texte{
+  flex: 1;
+}
+
+.hero-texte h1{
+  font-size: 46px;
+  margin-bottom: 14px;
+}
+
+.hero-texte p{
+  line-height: 1.8;
+  max-width: 600px;
+}
+
+.hero-image img{
+  width: 420px;
+  max-width: 100%;
+  border-radius: 14px;
+  display: block;
+}
+
+.caracteriques {
+    margin-top: 60px;
+}
+
+.caracteriques h2 {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.caracteriques > p {
+    max-width: 900px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.caracteriques h3 {
+    margin-top: 25px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    color: #9b59b6;
+}
+
+.caracteriques ul {
+    background: #ffffff;
+    padding: 20px 25px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+    line-height: 1.8;
+    list-style: disc;
+}
+
+.caracteriques ul li {
+    margin-bottom: 10px;
+}
+section {
+  margin-bottom: 55px;
+}
+
+h2{
+  margin-bottom: 12px;
+  font-size : 20px;
+}
+
+h3{
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-size: 20px;
+}
+
+ul, ol{
+  margin-left: 22px;
+  line-height: 1.8;
+}
+
+.dogs-breeds {
+  display: flex;
+  gap: 35px;
+  margin-top: 40px;
+}
+
+.dogs-breeds-p {
+  flex: 1;
+  background: #ffffff;
+  border-radius: 18px;
+  overflow: hidden; 
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: all 0.35s ease;
+  border: 1px solid #eee;
+}
+
+.dogs-breeds-p:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+}
+
+.image-race {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.dogs-breeds-p h3 {
+  padding: 18px 20px 5px 20px;
+  font-size: 20px;
+  color: #2c3e50;
+}
+
+.dogs-breeds-p p {
+  padding: 0 20px 22px 20px;
+  line-height: 1.6;
+  color: #555;
+  font-size: 15px;
+}
+
+.exigences-responsabilites {
+  margin-top: 40px;
+}
+
+.exigences-responsabilites h2 {
+  font-size: 28px;
+  margin-bottom: 14px;
+}
+
+.exigences-responsabilites ul {
+  list-style: none;                 
+  background: #ffffff;
+  border: 1px solid #ececec;
+  border-radius: 14px;
+  padding: 18px 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+}
+
+.exigences-responsabilites li {
+  padding: 14px 8px 14px 34px;
+  border-bottom: 1px solid #f2f2f2;
+  position: relative;
+  line-height: 1.6;
+  color: #333;
+}
+
+.exigences-responsabilites li:last-child {
+  border-bottom: none;
+}
+
+.exigences-responsabilites li::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #9b59b6;
+  position: absolute;
+  left: 12px;
+  top: 22px;
+}
+
+.exigences-responsabilites li:hover {
+  background: #faf7fc;
+  border-radius: 10px;
+}
+
+.budget table{
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 18px;
+  margin-bottom: 14px;
+  background: #fff;
+  border: 1px solid #ececec;
+  border-radius: 14px;
+  overflow: hidden; 
+  box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+}
+
+.budget caption{
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #2c3e50;
+}
+
+
+.budget thead th{
+  background: #9b59b6;
+  color: #fff;
+  text-align: left;
+  padding: 16px 18px;
+  font-size: 15px;
+}
+
+
+.budget tbody td{
+  padding: 16px 18px;
+  border-top: 1px solid #f0f0f0;
+  vertical-align: top;
+  color: #333;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.budget tbody tr:nth-child(even){
+  background: #faf7fc; 
+}
+
+.budget tbody tr:hover{
+  background: #f3ecf7;
+}
+
+.budget tbody td:nth-child(2),
+.budget tbody td:nth-child(3){
+  white-space: nowrap;
+}
+
+.budget thead th:nth-child(2),
+.budget thead th:nth-child(3),
+.budget tbody td:nth-child(2),
+.budget tbody td:nth-child(3){
+  text-align: center;
+}
+
+.avant-adopter {
+    margin-top: 50px;
+}
+
+.avant-adopter h2 {
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+
+.avant-adopter ol {
+    list-style: none;
+    background: #ffffff;
+    padding: 20px 25px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.04);
+    border: 1px solid #ececec;
+    counter-reset: step;
+}
+
+.avant-adopter li {
+    counter-increment: step;
+    padding: 16px 15px 16px 55px;
+    position: relative;
+    border-bottom: 1px solid #f2f2f2;
+    line-height: 1.6;
+}
+
+.avant-adopter li:last-child {
+    border-bottom: none;
+}
+
+.avant-adopter li::before {
+    content: counter(step);
+    position: absolute;
+    left: 15px;
+    top: 16px;
+    width: 28px;
+    height: 28px;
+    background: #9b59b6;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.avant-adopter li:hover {
+    background: #faf7fc;
+    border-radius: 10px;
+}

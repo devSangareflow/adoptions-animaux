@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Famille d’accueil — Abdoulaye Adoptions</title>
+
+    <link rel="stylesheet" href="../css/header.css">
+    <link rel="stylesheet" href="../css/general.css">
+    <link rel="stylesheet" href="../css/familleAccueil.css">
+
+    <!-- Auteur : ABDOULAYE SANGARE SANA72340405 -->
+</head>
+
+<body>
+<header class="header" id="top">
+    <div class="logo_container">
+        <img class="logo_site" src="../images/Logo_plateforme.PNG" alt="Logo">
+        <span class="nom_site">Abdoulaye Adoptions</span>
+    </div>
+
+    <nav class="lien_navigation" aria-label="Navigation principale">
+        <a href="../index.html">Accueil</a>
+        <a href="chien.html">Adopter un chien</a>
+        <a href="chat.html">Adopter un chat</a>
+        <a href="lapin.html">Adopter un lapin</a>
+        <a href="refuges.html">Refuges</a>
+        <a href="apropos.html">À propos</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+    <a class="button_inscription" href="familleAccueil.html">DEVENIR BÉNÉVOLE</a>
+</header>
+
+<main class="fa-main">
+    <section class="fa-hero">
+        <h1>Devenir famille d’accueil</h1>
+        <p>
+            Les familles d’accueil offrent un environnement temporaire et sécuritaire à un animal en attente d’adoption.
+            Remplissez ce formulaire pour proposer votre aide. (Aucune soumission réelle : site statique.)
+        </p>
+    </section>
+
+    <section class="fa-form-section" aria-label="Formulaire famille d’accueil">
+        <h2>Formulaire</h2>
+        <form class="fa-form" action="#" method="post">
+
+            <div class="fa-row">
+                <div class="fa-field">
+                    <label for="nom">Nom complet</label>
+                    <input type="text" id="nom" name="nom" placeholder="Ex : Abdoulaye Sangaré" required>
+                </div>
+
+                <div class="fa-field">
+                    <label for="email">Adresse courriel</label>
+                    <input type="email" id="email" name="email" placeholder="Ex : nom@mail.com" required>
+                </div>
+            </div>
+
+            <div class="fa-row">
+                <div class="fa-field">
+                    <label for="tel">Téléphone</label>
+                    <input type="tel" id="tel" name="tel" placeholder="Ex : 514 123 4567" required>
+                </div>
+
+                <div class="fa-field">
+                    <label for="dateDispo">Date de disponibilité pour une entrevue</label>
+                    <input type="date" id="dateDispo" name="dateDispo" required>
+                </div>
+            </div>
+
+            <div class="fa-row">
+                <div class="fa-field">
+                    <label for="animal">Type d’animal que vous pouvez accueillir</label>
+                    <select id="animal" name="animal" required>
+                        <option value="">— Choisir —</option>
+                        <option value="chien">Chien</option>
+                        <option value="chat">Chat</option>
+                        <option value="lapin">Lapin</option>
+                        <option value="tous">Peu importe</option>
+                    </select>
+                </div>
+
+                <div class="fa-field">
+                    <label for="logement">Type de logement</label>
+                    <select id="logement" name="logement" required>
+                        <option value="">— Choisir —</option>
+                        <option value="appartement">Appartement</option>
+                        <option value="maison">Maison</option>
+                        <option value="autre">Autre</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="fa-field">
+                <label for="experience">Expérience avec les animaux</label>
+                <textarea id="experience" name="experience" rows="4"
+                          placeholder="Décrivez brièvement votre expérience (animaux précédents, habitudes, etc.)." required></textarea>
+            </div>
+
+            <fieldset class="fa-fieldset">
+                <legend>Conditions à la maison</legend>
+
+                <div class="fa-check">
+                    <input type="checkbox" id="enfants" name="conditions" value="enfants">
+                    <label for="enfants">Présence d’enfants</label>
+                </div>
+
+                <div class="fa-check">
+                    <input type="checkbox" id="animauxMaison" name="conditions" value="animauxMaison">
+                    <label for="animauxMaison">Autres animaux à la maison</label>
+                </div>
+
+                <div class="fa-check">
+                    <input type="checkbox" id="cour" name="conditions" value="cour">
+                    <label for="cour">Cour / espace extérieur</label>
+                </div>
+            </fieldset>
+
+            <div class="fa-actions">
+                <button type="submit" class="fa-submit">Soumettre</button>
+            </div>
+
+        </form>
+    </section>
+</main>
+
+<footer class="footer">
+    <p>© 2026 — Abdoulaye Adoptions</p>
+    <p><a href="../index.html">Accueil</a> | <a href="#top">Retour en haut</a></p>
+</footer>
+</body>
+</html>
